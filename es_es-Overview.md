@@ -1,9 +1,5 @@
 # 📚 Corres rápido, renderiza eso primero (Velocity Render) — Descripción general
 
-
-
-
-
 > 📌 **Repository Source Disclaimer**: The documentation in this Wiki reflects the **current source code state in the repository**, which may include recent unreleased commits or developmental features ahead of public release builds on CurseForge and Modrinth.
 
 ---
@@ -11,7 +7,7 @@
 ## ⚡ 1. Priorización anisotrópica de renderizado
 Sustituye la ordenación radial por el producto escalar direccional.
 
-### 数学公式 / Formulas:
+### Fórmulas / Formulas:
 $$\vec{v}_{\text{smooth}} = \alpha \cdot \vec{v}_{\text{eff}} + (1.0 - \alpha) \cdot \vec{v}_{\text{smooth}}, \quad \alpha = 0.65$$
 $$\text{BiasedDistSqr} = \max\left(0.0,\, \text{DistSqr} - 2.0 \cdot (\vec{d}_{\text{norm}} \cdot \Delta\vec{P}) \cdot \text{LeadOffset}\right)$$
 
@@ -28,7 +24,7 @@ $$\text{msptFactor} = \begin{cases} 1.0 & \text{if } \text{mspt} \le 25.0 \\ \ma
 ## ⌨️ 3. GameRules dinámicos y comandos
 Control total mediante velocityrender:* y comandos /velocityrender.
 
-### 指令列表 / Commands:
+### Lista de comandos / Commands:
 - `/velocityrender help`
 - `/velocityrender status`
 - `/velocityrender get <rule>`
@@ -44,5 +40,5 @@ Caché volátil ultrarrápida sin sobrecarga de memoria.
 ---
 
 ## 🔙 Navigation
-- [[English Portal|Home]]
-- [[English Portal|Home]]
+- [[🏠 es_es Home|es_es-Home]]
+- [[🌐 English Main Portal|Home]]

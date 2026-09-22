@@ -1,9 +1,5 @@
 # 📚 Du rennst schnell, rendere das zuerst (Velocity Render) — Technische Übersicht
 
-
-
-
-
 > 📌 **Repository Source Disclaimer**: The documentation in this Wiki reflects the **current source code state in the repository**, which may include recent unreleased commits or developmental features ahead of public release builds on CurseForge and Modrinth.
 
 ---
@@ -44,5 +40,5 @@ Lock-free Cache mit primitiven Datentypen.
 ---
 
 ## 🔙 Navigation
-- [[English Portal|Home]]
-- [[English Portal|Home]]
+- [[🏠 de_de Home|de_de-Home]]
+- [[🌐 English Main Portal|Home]]
